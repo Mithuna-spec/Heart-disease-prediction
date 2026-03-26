@@ -1,49 +1,85 @@
-# Heart Disease Prediction System
+# ❤️ Heart Disease Prediction System
 
-## Problem Statement
-Predict whether a patient has heart disease using clinical features.
+## 📌 Overview
+This project predicts whether a person is at **high risk or low risk of heart disease** using machine learning.
 
-## Dataset
-UCI Heart Disease Dataset
+It takes medical inputs such as age, cholesterol, ECG results, etc., and gives an instant prediction through a web application.
 
-## Features Used
-- Age
-- Sex
-- Chest Pain Type
-- Resting Blood Pressure
-- Cholesterol
-- Max Heart Rate
-- Oldpeak (ST depression)
-- Exercise Angina
-- ST Slope
-- ECG Results
+---
 
-## Machine Learning Models
-- Logistic Regression
-- Decision Tree
-- Random Forest (Best)
-- SVM
+## 🎯 Problem Statement
+Heart disease is one of the leading causes of death.  
+This project helps in **early risk detection** using machine learning models trained on medical data.
 
-## Best Model
-Random Forest Classifier
+---
 
-## Tech Stack
-- Python
-- Pandas, NumPy
-- Scikit-learn
-- Streamlit
+## 📊 Dataset
+- UCI Heart Disease Dataset  
+- Features include:
+  - Age
+  - Sex
+  - Chest Pain Type
+  - Resting Blood Pressure
+  - Cholesterol
+  - Maximum Heart Rate
+  - Oldpeak (ST Depression)
+  - ECG Results
+  - Exercise Angina
+  - ST Slope
 
-## How to Run
+---
 
-1. Install dependencies:
+## ⚙️ Machine Learning Pipeline
+
+### 🔹 Data Preprocessing
+- Replaced invalid values (Cholesterol = 0 → median)
+- One-hot encoding for categorical variables
+- Feature scaling using StandardScaler
+
+### 🔹 Models Used
+- Logistic Regression  
+- Decision Tree  
+- Random Forest ✅ (Best Model)  
+- SVM  
+
+### 🔹 Evaluation Metrics
+- Accuracy  
+- Precision, Recall, F1-score  
+- Confusion Matrix  
+- ROC-AUC Score  
+
+---
+
+## 🧠 Best Model
+**Random Forest Classifier**
+
+- Captures non-linear relationships  
+- More accurate and stable  
+- Performs best on this dataset  
+
+---
+
+## 🌐 Web Application (Streamlit)
+
+Users can:
+- Enter medical details  
+- Get instant prediction  
+- Understand medical terms via tooltips  
+
+---
+
+## 📸 Screenshots
+
+### 🔹 Application Interface
+![App UI](images/app.png)
+
+### 🔹 Prediction Output
+![Prediction Result](images/result.png)
+
+---
+
+## 🚀 How to Run
+
+```bash
 pip install -r requirements.txt
-
-2. Run app:
 python -m streamlit run app/app.py
-
-## Output
-- Predicts High / Low risk of heart disease
-- Interactive UI for input
-
-## Disclaimer
-This tool is for educational purposes only and not a medical diagnosis system.
